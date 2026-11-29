@@ -8856,10 +8856,16 @@
           "result": "TP",
           "bar_start": 1794931200,
           "bar_end": 1794945600
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1795968000,
+          "bar_end": 1795982400
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/IBM-USDT-SWAP/2026-11-27T00:00Z/L/1795752000": {
