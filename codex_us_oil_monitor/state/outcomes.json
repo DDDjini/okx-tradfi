@@ -4317,8 +4317,16 @@
       "sl": 162.4538517061729,
       "tp1": 175.46344850129302,
       "tp2": 184.48976987318815,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1795996800,
+          "bar_end": 1796011200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "COST-USDT-SWAP": {
