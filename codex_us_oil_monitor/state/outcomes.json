@@ -3092,10 +3092,16 @@
           "result": "TP",
           "bar_start": 1795593600,
           "bar_end": 1795608000
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796054400,
+          "bar_end": 1796068800
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
