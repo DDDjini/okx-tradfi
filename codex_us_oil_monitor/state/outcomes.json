@@ -2262,6 +2262,15 @@
         "tp1",
         "tp2"
       ]
+    },
+    "okx-v1/META-USDT-SWAP/2026-11-30T00:00Z/L/1796126400": {
+      "ready": 1796126400,
+      "side": 1,
+      "sl": 605.5504077152915,
+      "tp1": 654.0439741081971,
+      "tp2": 687.6897912403534,
+      "results": {},
+      "announced": []
     }
   },
   "AMZN-USDT-SWAP": {
@@ -2656,10 +2665,16 @@
           "result": "TP",
           "bar_start": 1795608000,
           "bar_end": 1795622400
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796112000,
+          "bar_end": 1796126400
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/AMZN-USDT-SWAP/2026-11-25T00:00Z/S/1795608000": {
@@ -2673,10 +2688,16 @@
           "result": "TP",
           "bar_start": 1795608000,
           "bar_end": 1795622400
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796112000,
+          "bar_end": 1796126400
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
