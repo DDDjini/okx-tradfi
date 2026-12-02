@@ -1838,10 +1838,16 @@
           "result": "TP",
           "bar_start": 1795953600,
           "bar_end": 1795968000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796140800,
+          "bar_end": 1796155200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -4367,8 +4373,16 @@
       "sl": 167.88601488490843,
       "tp1": 181.33062908305368,
       "tp2": 190.6587743272724,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796140800,
+          "bar_end": 1796155200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     },
     "okx-v1/PLTR-USDT-SWAP/2026-12-01T00:00Z/L/1796140800": {
       "ready": 1796140800,
@@ -4376,8 +4390,16 @@
       "sl": 163.4051060037205,
       "tp1": 176.49088095485692,
       "tp2": 185.57005627207795,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796140800,
+          "bar_end": 1796155200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "COST-USDT-SWAP": {
