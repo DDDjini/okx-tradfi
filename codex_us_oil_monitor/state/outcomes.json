@@ -2281,8 +2281,16 @@
       "sl": 605.5504077152915,
       "tp1": 654.0439741081971,
       "tp2": 687.6897912403534,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796212800,
+          "bar_end": 1796227200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "AMZN-USDT-SWAP": {
@@ -9817,10 +9825,16 @@
           "result": "TP",
           "bar_start": 1795953600,
           "bar_end": 1795968000
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796212800,
+          "bar_end": 1796227200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/QCOM-USDT-SWAP/2026-11-29T00:00Z/L/1795924800": {
@@ -9834,10 +9848,16 @@
           "result": "TP",
           "bar_start": 1795953600,
           "bar_end": 1795968000
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796212800,
+          "bar_end": 1796227200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   }
