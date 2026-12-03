@@ -5856,7 +5856,9 @@
           "bar_end": 1796256000
         }
       },
-      "announced": []
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "ADBE-USDT-SWAP": {
@@ -6126,8 +6128,16 @@
       "sl": 236.10287999999997,
       "tp1": 219.2182272,
       "tp2": 207.50331359999998,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796284800,
+          "bar_end": 1796299200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "BB-USDT-SWAP": {
@@ -7599,8 +7609,16 @@
       "sl": 20.847760834912254,
       "tp1": 22.517287040014835,
       "tp2": 23.67563808681354,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796270400,
+          "bar_end": 1796284800
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "GEV-USDT-SWAP": {
@@ -7817,7 +7835,9 @@
           "bar_end": 1796256000
         }
       },
-      "announced": []
+      "announced": [
+        "tp1"
+      ]
     },
     "okx-v1/GEV-USDT-SWAP/2026-12-03T00:00Z/L/1796270400": {
       "ready": 1796270400,
@@ -7825,8 +7845,16 @@
       "sl": 759.5531767073036,
       "tp1": 820.3795619830868,
       "tp2": 862.5821382839814,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796270400,
+          "bar_end": 1796284800
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "HIMS-USDT-SWAP": {
@@ -9055,10 +9083,16 @@
           "result": "TP",
           "bar_start": 1796227200,
           "bar_end": 1796241600
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796284800,
+          "bar_end": 1796299200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/IBM-USDT-SWAP/2026-11-29T00:00Z/L/1796054400": {
@@ -9067,8 +9101,22 @@
       "sl": 235.37623005247127,
       "tp1": 254.2255821360189,
       "tp2": 267.3036438344353,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796270400,
+          "bar_end": 1796284800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796284800,
+          "bar_end": 1796299200
+        }
+      },
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     }
   },
   "HOOD-USDT-SWAP": {
@@ -9632,6 +9680,15 @@
           "bar_end": 1793908800
         }
       },
+      "announced": []
+    },
+    "okx-v1/CSCO-USDT-SWAP/2026-12-03T00:00Z/L/1796299200": {
+      "ready": 1796299200,
+      "side": 1,
+      "sl": 98.33175416104862,
+      "tp1": 106.2063379912054,
+      "tp2": 111.66988351381417,
+      "results": {},
       "announced": []
     }
   },
