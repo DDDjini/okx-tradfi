@@ -309,6 +309,29 @@
       "sl": 345.044757,
       "tp1": 372.67656208000005,
       "tp2": 391.84806729,
+      "results": {
+        "tp1": {
+          "result": "SL",
+          "bar_start": 1796299200,
+          "bar_end": 1796313600
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796299200,
+          "bar_end": 1796313600
+        }
+      },
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
+    },
+    "okx-v1/AAPL-USDT-SWAP/2026-12-03T00:00Z/S/1796313600": {
+      "ready": 1796313600,
+      "side": -1,
+      "sl": 359.44792157092934,
+      "tp1": 333.74237594011464,
+      "tp2": 315.90734849401565,
       "results": {},
       "announced": []
     }
@@ -5854,10 +5877,16 @@
           "result": "TP",
           "bar_start": 1796241600,
           "bar_end": 1796256000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796313600,
+          "bar_end": 1796328000
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -7614,10 +7643,16 @@
           "result": "TP",
           "bar_start": 1796270400,
           "bar_end": 1796284800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796313600,
+          "bar_end": 1796328000
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -7833,10 +7868,16 @@
           "result": "TP",
           "bar_start": 1796241600,
           "bar_end": 1796256000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796299200,
+          "bar_end": 1796313600
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/GEV-USDT-SWAP/2026-12-03T00:00Z/L/1796270400": {
@@ -7850,10 +7891,16 @@
           "result": "TP",
           "bar_start": 1796270400,
           "bar_end": 1796284800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796299200,
+          "bar_end": 1796313600
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -9688,8 +9735,22 @@
       "sl": 98.33175416104862,
       "tp1": 106.2063379912054,
       "tp2": 111.66988351381417,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796299200,
+          "bar_end": 1796313600
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796313600,
+          "bar_end": 1796328000
+        }
+      },
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     }
   },
   "QCOM-USDT-SWAP": {
