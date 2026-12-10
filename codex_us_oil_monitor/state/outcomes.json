@@ -6211,10 +6211,16 @@
           "result": "TP",
           "bar_start": 1796284800,
           "bar_end": 1796299200
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796846400,
+          "bar_end": 1796860800
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/ADBE-USDT-SWAP/2026-12-03T00:00Z/S/1796414400": {
@@ -6228,10 +6234,16 @@
           "result": "TP",
           "bar_start": 1796414400,
           "bar_end": 1796428800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796846400,
+          "bar_end": 1796860800
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/ADBE-USDT-SWAP/2026-12-04T00:00Z/S/1796414400": {
@@ -6245,10 +6257,16 @@
           "result": "TP",
           "bar_start": 1796414400,
           "bar_end": 1796428800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796846400,
+          "bar_end": 1796860800
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
