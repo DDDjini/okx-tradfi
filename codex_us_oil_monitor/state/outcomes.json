@@ -2338,8 +2338,16 @@
       "sl": 619.7971361327773,
       "tp1": 669.4316061756393,
       "tp2": 703.8690053345913,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796904000,
+          "bar_end": 1796918400
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     },
     "okx-v1/META-USDT-SWAP/2026-12-10T00:00Z/L/1796904000": {
       "ready": 1796904000,
@@ -2347,8 +2355,16 @@
       "sl": 620.5492700727531,
       "tp1": 670.2439723550619,
       "tp2": 704.7231618599222,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796904000,
+          "bar_end": 1796918400
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "AMZN-USDT-SWAP": {
@@ -4083,8 +4099,22 @@
       "sl": 60.82792299999999,
       "tp1": 56.477877119999995,
       "tp2": 53.45972730999999,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "SL",
+          "bar_start": 1796904000,
+          "bar_end": 1796918400
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1796904000,
+          "bar_end": 1796918400
+        }
+      },
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     }
   },
   "PLTR-USDT-SWAP": {
@@ -4482,10 +4512,16 @@
           "result": "TP",
           "bar_start": 1796140800,
           "bar_end": 1796155200
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1796904000,
+          "bar_end": 1796918400
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/PLTR-USDT-SWAP/2026-12-01T00:00Z/L/1796140800": {
