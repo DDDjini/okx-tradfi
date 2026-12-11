@@ -2423,8 +2423,16 @@
       "sl": 620.7863534502318,
       "tp1": 670.5000417960622,
       "tp2": 704.9924042157817,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1796990400,
+          "bar_end": 1797004800
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "AMZN-USDT-SWAP": {
