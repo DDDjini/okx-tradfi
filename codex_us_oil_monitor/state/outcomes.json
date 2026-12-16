@@ -452,8 +452,16 @@
       "sl": 354.2498971323077,
       "tp1": 328.91608283273314,
       "tp2": 311.33897010241037,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797350400,
+          "bar_end": 1797364800
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "NVDA-USDT-SWAP": {
