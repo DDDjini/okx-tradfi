@@ -4056,8 +4056,16 @@
       "sl": 324.192479711258,
       "tp1": 350.15439690040495,
       "tp2": 368.16730011871755,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797393600,
+          "bar_end": 1797408000
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "NFLX-USDT-SWAP": {
