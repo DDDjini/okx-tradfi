@@ -2460,10 +2460,16 @@
           "result": "TP",
           "bar_start": 1796731200,
           "bar_end": 1796745600
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797508800,
+          "bar_end": 1797523200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/META-USDT-SWAP/2026-12-09T00:00Z/L/1796803200": {
@@ -2477,10 +2483,16 @@
           "result": "TP",
           "bar_start": 1796904000,
           "bar_end": 1796918400
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797508800,
+          "bar_end": 1797523200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/META-USDT-SWAP/2026-12-10T00:00Z/L/1796904000": {
@@ -2494,10 +2506,16 @@
           "result": "TP",
           "bar_start": 1796904000,
           "bar_end": 1796918400
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797508800,
+          "bar_end": 1797523200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/META-USDT-SWAP/2026-12-11T00:00Z/L/1796990400": {
@@ -2511,10 +2529,16 @@
           "result": "TP",
           "bar_start": 1796990400,
           "bar_end": 1797004800
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797508800,
+          "bar_end": 1797523200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -7459,6 +7483,15 @@
         "tp1",
         "tp2"
       ]
+    },
+    "okx-v1/ORCL-USDT-SWAP/2026-12-17T00:00Z/L/1797523200": {
+      "ready": 1797523200,
+      "side": 1,
+      "sl": 109.0869072717174,
+      "tp1": 117.82278311785328,
+      "tp2": 123.88391046053746,
+      "results": {},
+      "announced": []
     }
   },
   "RKLB-USDT-SWAP": {
