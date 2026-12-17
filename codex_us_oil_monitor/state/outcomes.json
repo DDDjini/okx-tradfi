@@ -4053,10 +4053,16 @@
           "result": "TP",
           "bar_start": 1797249600,
           "bar_end": 1797264000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797451200,
+          "bar_end": 1797465600
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/AVGO-USDT-SWAP/2026-12-15T00:00Z/L/1797393600": {
@@ -4070,10 +4076,16 @@
           "result": "TP",
           "bar_start": 1797393600,
           "bar_end": 1797408000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797451200,
+          "bar_end": 1797465600
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
