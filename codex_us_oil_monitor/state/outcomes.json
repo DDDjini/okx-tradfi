@@ -2975,8 +2975,22 @@
       "sl": 260.4576097431311,
       "tp1": 241.83125368330388,
       "tp2": 228.90791113617655,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "SL",
+          "bar_start": 1797523200,
+          "bar_end": 1797537600
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1797523200,
+          "bar_end": 1797537600
+        }
+      },
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     }
   },
   "GOOGL-USDT-SWAP": {
@@ -7490,8 +7504,16 @@
       "sl": 109.0869072717174,
       "tp1": 117.82278311785328,
       "tp2": 123.88391046053746,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797523200,
+          "bar_end": 1797537600
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "RKLB-USDT-SWAP": {
