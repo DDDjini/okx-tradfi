@@ -1333,8 +1333,16 @@
       "sl": 455.88691514244283,
       "tp1": 492.3951597170401,
       "tp2": 517.7253181718871,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797595200,
+          "bar_end": 1797609600
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "TSLA-USDT-SWAP": {
@@ -7530,8 +7538,16 @@
       "sl": 109.312394534453,
       "tp1": 118.06632780637361,
       "tp2": 124.1399837562736,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797595200,
+          "bar_end": 1797609600
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "RKLB-USDT-SWAP": {
