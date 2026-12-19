@@ -9952,7 +9952,9 @@
           "bar_end": 1797667200
         }
       },
-      "announced": []
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "CSCO-USDT-SWAP": {
