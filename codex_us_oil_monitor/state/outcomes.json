@@ -7556,10 +7556,16 @@
           "result": "TP",
           "bar_start": 1797523200,
           "bar_end": 1797537600
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797825600,
+          "bar_end": 1797840000
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/ORCL-USDT-SWAP/2026-12-18T00:00Z/L/1797595200": {
@@ -7573,10 +7579,16 @@
           "result": "TP",
           "bar_start": 1797595200,
           "bar_end": 1797609600
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1797825600,
+          "bar_end": 1797840000
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
@@ -7807,8 +7819,16 @@
       "sl": 55.438908,
       "tp1": 59.87855552,
       "tp2": 62.95887276,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797825600,
+          "bar_end": 1797840000
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     },
     "okx-v1/RKLB-USDT-SWAP/2026-12-21T00:00Z/L/1797825600": {
       "ready": 1797825600,
@@ -7816,8 +7836,16 @@
       "sl": 55.681941,
       "tp1": 60.14105104,
       "tp2": 63.23487177,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797825600,
+          "bar_end": 1797840000
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "ASML-USDT-SWAP": {
@@ -10019,6 +10047,23 @@
       "sl": 69.04211562781603,
       "tp1": 74.57113249486157,
       "tp2": 78.40727622003082,
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797825600,
+          "bar_end": 1797840000
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
+    },
+    "okx-v1/HOOD-USDT-SWAP/2026-12-21T00:00Z/L/1797840000": {
+      "ready": 1797840000,
+      "side": 1,
+      "sl": 69.32064928504309,
+      "tp1": 74.87197162860605,
+      "tp2": 78.72359134450507,
       "results": {},
       "announced": []
     }
