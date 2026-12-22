@@ -1363,7 +1363,9 @@
           "bar_end": 1797883200
         }
       },
-      "announced": []
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "TSLA-USDT-SWAP": {
@@ -8359,7 +8361,10 @@
           "bar_end": 1797883200
         }
       },
-      "announced": []
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     },
     "okx-v1/BOT-USDT-SWAP/2026-12-21T00:00Z/L/1797868800": {
       "ready": 1797868800,
@@ -8379,7 +8384,10 @@
           "bar_end": 1797883200
         }
       },
-      "announced": []
+      "announced": [
+        "tp1",
+        "tp2"
+      ]
     }
   },
   "GEV-USDT-SWAP": {
@@ -9596,6 +9604,21 @@
         "tp1",
         "tp2"
       ]
+    },
+    "okx-v1/CRWV-USDT-SWAP/2026-12-20T00:00Z/L/1797897600": {
+      "ready": 1797897600,
+      "side": 1,
+      "sl": 49.49806177191946,
+      "tp1": 53.46195563488135,
+      "tp2": 56.21218536564424,
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797897600,
+          "bar_end": 1797912000
+        }
+      },
+      "announced": []
     }
   },
   "IBM-USDT-SWAP": {
