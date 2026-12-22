@@ -4486,8 +4486,16 @@
       "sl": 59.225675110360534,
       "tp1": 63.96857375519022,
       "tp2": 67.25929275876588,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797940800,
+          "bar_end": 1797955200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     },
     "okx-v1/NFLX-USDT-SWAP/2026-12-21T00:00Z/L/1797868800": {
       "ready": 1797868800,
@@ -4495,8 +4503,16 @@
       "sl": 59.30913473184018,
       "tp1": 64.05871697335114,
       "tp2": 67.35407319147814,
-      "results": {},
-      "announced": []
+      "results": {
+        "tp1": {
+          "result": "TP",
+          "bar_start": 1797940800,
+          "bar_end": 1797955200
+        }
+      },
+      "announced": [
+        "tp1"
+      ]
     }
   },
   "PLTR-USDT-SWAP": {
@@ -5697,10 +5713,16 @@
           "result": "TP",
           "bar_start": 1796976000,
           "bar_end": 1796990400
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1797940800,
+          "bar_end": 1797955200
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
