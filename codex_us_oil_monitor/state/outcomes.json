@@ -4451,10 +4451,16 @@
           "result": "TP",
           "bar_start": 1794931200,
           "bar_end": 1794945600
+        },
+        "tp2": {
+          "result": "SL",
+          "bar_start": 1798027200,
+          "bar_end": 1798041600
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     },
     "okx-v1/NFLX-USDT-SWAP/2026-12-05T00:00Z/S/1796500800": {
