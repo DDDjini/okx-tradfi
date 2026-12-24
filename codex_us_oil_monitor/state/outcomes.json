@@ -9644,10 +9644,16 @@
           "result": "TP",
           "bar_start": 1797897600,
           "bar_end": 1797912000
+        },
+        "tp2": {
+          "result": "TP",
+          "bar_start": 1798056000,
+          "bar_end": 1798070400
         }
       },
       "announced": [
-        "tp1"
+        "tp1",
+        "tp2"
       ]
     }
   },
